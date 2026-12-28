@@ -15,8 +15,8 @@ export default function Navbar() {
               <Link className="nav-link" to="aboutme">About Me</Link>
               <Link className="nav-link" to="projects">Projects</Link>
               <Link className="nav-link" to="games">Games</Link>
-              <a href="https://github.com/APeffer" target="_blank" className="nav-link">Github</a>
-              <a href="https://www.linkedin.com/in/apeffer/" target="_blank" className="nav-link">LinkedIn</a>
+              <a href="https://github.com/APeffer" target="_blank" rel="noopener noreferrer" className="nav-link">Github</a>
+              <a href="https://www.linkedin.com/in/apeffer/" target="_blank" rel="noopener noreferrer" className="nav-link">LinkedIn</a>
             </div>
             <div className="navbar-nav ms-auto">
               <Link className="nav-link" to="contact">Contact</Link> 
