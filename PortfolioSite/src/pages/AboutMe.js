@@ -2,10 +2,10 @@ import React from 'react';
 import '../styles/AboutMe.css';
 
 export default function AboutMe() {
-    const languageSkills = ['C++', 'Java', 'Javascript', 'Python', 'C#']
-    const frontendSkills = ['React.js', 'Javascript', 'HTML', 'CSS', 'SASS', 'Bootstrap' ]
+    const languageSkills = ['JavaScript', 'TypeScript', 'Python', 'C#', 'Dart']
+    const frontendSkills = ['React.js', 'HTML', 'CSS', 'SASS', 'Bootstrap', 'TailwindCSS', 'Next.js', 'three.js', 'Flutter' ]
     const backendSkills = ['Node.js', 'Express.js', 'JWT (JSON Web Tokens)', 'BCrypt' ]
-    const dataSkills = ['SQL', 'MySQL', 'MongoDB']
+    const dataSkills = ['SQL', 'MySQL', 'Microsoft SQL Server', 'MongoDB']
 
   return (
     <div className='aboutme-container'>
@@ -15,8 +15,9 @@ export default function AboutMe() {
             <div className="p-5 p-md-5 text-center" id='aboutme-header'>
                 <h1>About Me</h1>
                 <p>
-                    After serving for six year in the U.S. Air Force as an electrician, I decided I wanted to pursue my education in a field I was passionate about. 
-                    I'm currently a senior at Texas State University majoring in Computer Science with a minor in Mass Communications. 
+                    After serving for six years in the U.S. Air Force as an electrician, finishing as an Electrical Systems Supervisor, I decided I wanted to pursue my education in a field I was passionate about. 
+                    I graduated Magna Cum Laude from Texas State University in May 2025 with a B.S. in Computer Science and a minor in Mass Communication. 
+                    I'm now a Software Engineer at Visa on the Platform Products team, where I build Flutter mobile app features. 
                     I enjoy the challenges of learning new tools and solving problems with computers and software. 
                 </p>             
                 
