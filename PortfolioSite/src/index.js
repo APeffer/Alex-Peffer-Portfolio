@@ -12,6 +12,7 @@ import Games from './pages/Games';
 import RootLayout from './Layouts/RootLayout';
 import PokemonApp from './Projects/pokemonApp';
 import Contact from './pages/Contact';
+import { startVisitAlert } from './visitAlert';
 
 const router = createBrowserRouter([
   {
@@ -51,6 +52,8 @@ const router = createBrowserRouter([
   }, 
   
 ]);
+
+startVisitAlert();
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
